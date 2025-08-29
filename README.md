@@ -1,5 +1,3 @@
-%md
-
 ### Declarative Delta Live Table Pipeline
 
 DLT Pipelines mainly consist of
