@@ -1,0 +1,30 @@
+resources:
+  pipelines:
+    pipeline_sales_dwh_pipeline:
+      name: sales_dwh_pipeline
+      libraries:
+        - notebook:
+            path: /Users/shivp436@shivp436az1gmail.onmicrosoft.com/sales_dwh_dlt_pipeline/source_code/01_bronze/01_sales_ingestion
+        - notebook:
+            path: /Users/shivp436@shivp436az1gmail.onmicrosoft.com/sales_dwh_dlt_pipeline/source_code/01_bronze/02_products_ingestion
+        - notebook:
+            path: /Users/shivp436@shivp436az1gmail.onmicrosoft.com/sales_dwh_dlt_pipeline/source_code/01_bronze/03_customers_ingestion
+        - notebook:
+            path: /Users/shivp436@shivp436az1gmail.onmicrosoft.com/sales_dwh_dlt_pipeline/source_code/02_silver/01_sales_silver_processing
+        - notebook:
+            path: /Users/shivp436@shivp436az1gmail.onmicrosoft.com/sales_dwh_dlt_pipeline/source_code/02_silver/02_products_silver_processing
+        - notebook:
+            path: /Users/shivp436@shivp436az1gmail.onmicrosoft.com/sales_dwh_dlt_pipeline/source_code/02_silver/03_customers_silver_processing
+        - notebook:
+            path: /Users/shivp436@shivp436az1gmail.onmicrosoft.com/sales_dwh_dlt_pipeline/source_code/03_gold/01_sales_gold_processing
+        - notebook:
+            path: /Users/shivp436@shivp436az1gmail.onmicrosoft.com/sales_dwh_dlt_pipeline/source_code/03_gold/02_products_gold_processing
+        - notebook:
+            path: /Users/shivp436@shivp436az1gmail.onmicrosoft.com/sales_dwh_dlt_pipeline/source_code/03_gold/03_customers_gold_processing
+        - notebook:
+            path: /Users/shivp436@shivp436az1gmail.onmicrosoft.com/sales_dwh_dlt_pipeline/source_code/03_gold/04_gold_sales_metrics
+      schema: _staging_views
+      development: true
+      photon: true
+      catalog: sales_dwh
+      serverless: true
